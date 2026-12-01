@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة معدل دوران العمالة Turnover Rate | Swordjob</title>
+<meta name="description" content="احسب معدل دوران العمالة (Employee Turnover Rate) ومعدل الاحتفاظ بالموظفين لشركتك شهريًا أو سنويًا، واعرف هل المعدل طبيعي ولا محتاج خطة.">
+<link rel="canonical" href="https://www.swordjob.com/tools/turnover-rate-calculator.html">
+<link rel="icon" href="../assets/swordjob-logo-transparent.png">
+<meta name="theme-color" content="#071b12">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Swordjob"><meta property="og:title" content="حاسبة معدل دوران العمالة Turnover Rate | Swordjob"><meta property="og:description" content="احسب معدل دوران العمالة (Employee Turnover Rate) ومعدل الاحتفاظ بالموظفين لشركتك شهريًا أو سنويًا، واعرف هل المعدل طبيعي ولا محتاج خطة."><meta property="og:url" content="https://www.swordjob.com/tools/turnover-rate-calculator.html"><meta property="og:image" content="https://www.swordjob.com/assets/consulting-meeting.jpg"><meta property="og:locale" content="ar_EG">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/sj-pages.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إزاي أحسب معدل دوران العمالة؟", "acceptedAnswer": {"@type": "Answer", "text": "معدل الدوران = (عدد اللي سابوا الشغل خلال الفترة ÷ متوسط عدد الموظفين) × 100، والمتوسط = (عدد أول الفترة + عدد آخر الفترة) ÷ 2."}}, {"@type": "Question", "name": "إيه المعدل الطبيعي لدوران العمالة؟", "acceptedAnswer": {"@type": "Answer", "text": "بيختلف حسب القطاع، لكن عمومًا أقل من 10% سنويًا ممتاز، و10-20% طبيعي، وأكتر من 20% محتاج دراسة الأسباب، وفي قطاعات زي الكول سنتر والتجزئة بيبقى أعلى."}}, {"@type": "Question", "name": "إيه الفرق بين الدوران الاختياري والإجباري؟", "acceptedAnswer": {"@type": "Answer", "text": "الاختياري هو الاستقالات بقرار الموظف، والإجباري هو الفصل أو إنهاء العقد من الشركة. الاختياري هو المؤشر الأهم لمشاكل بيئة العمل والرواتب."}}, {"@type": "Question", "name": "إزاي أقلل دوران العمالة؟", "acceptedAnswer": {"@type": "Answer", "text": "ابدأ بمقابلات نهاية الخدمة لمعرفة الأسباب الحقيقية، وراجع هيكل الرواتب مقارنة بالسوق، وحسّن التهيئة في أول 90 يوم ودور المدير المباشر."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة معدل دوران العمالة", "url": "https://www.swordjob.com/tools/turnover-rate-calculator.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "ar", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<header><div class="container nav">
+<a class="logo" href="../index.html" aria-label="Swordjob الرئيسية"><img class="logo-img" src="../assets/swordjob-logo-transparent.png" alt="Swordjob"></a>
+<nav class="nav-r" aria-label="القائمة"><a href="../index.html">الرئيسية</a><a href="../store/">متجر النماذج</a><a href="../tools/" class=on>أدوات HR مجانية</a><a href="../cv-bank/">بنك السير الذاتية</a><a class="btn" href="../consultation/">احجز استشارة</a></nav>
+</div></header>
+<main>
+
+<section class="hero"><div class="container"><div class="crumb"><a href="../index.html">الرئيسية</a> / <a href="../tools/">أدوات HR مجانية</a> / حاسبة معدل دوران العمالة</div>
+<h1>حاسبة معدل دوران العمالة</h1><p>احسب معدل دوران الموظفين ومعدل الاحتفاظ لشركتك، واعرف المعدل ده طبيعي ولا محتاج تدخل.</p></div></section>
+<section><div class="container grid g2" style="align-items:start">
+<form class="card" id="tf" style="background:#fff" onsubmit="return false"><h2>احسب معدل دوران العمالة</h2>
+<div class="row"><div class="field"><label for="s">عدد الموظفين أول الفترة</label><input id="s" type="number" min="0" value="100"></div>
+<div class="field"><label for="e">عدد الموظفين آخر الفترة</label><input id="e" type="number" min="0" value="110"></div></div>
+<div class="row"><div class="field"><label for="l">عدد اللي سابوا الشغل</label><input id="l" type="number" min="0" value="12"></div>
+<div class="field"><label for="v">منهم استقالات (اختياري)</label><input id="v" type="number" min="0" placeholder="الاستقالات بس"></div></div>
+<div class="field"><label for="p">الفترة</label><select id="p"><option value="12">سنة</option><option value="3">ربع سنة (3 شهور)</option><option value="1">شهر</option></select></div></form>
+<div><div class="result" id="res"></div>
+<div class="note" style="margin-top:14px">النتيجة استرشادية لأغراض التخطيط، ومش بديل عن الاستشارة القانونية أو المحاسبية. لو عندك حالة خاصة <a href="../consultation/" style="font-weight:800;text-decoration:underline">احجز استشارة</a>.</div>
+<div class="card" style="margin-top:14px"><h3>نماذج مرتبطة بـ 10 جنيه</h3><p>نموذج مقابلة نهاية الخدمة لمعرفة أسباب ترك العمل، وإجراء التهيئة لأول 90 يوم.</p><a class="btn-o" href="../store/">ادخل المتجر ←</a></div></div>
+</div></section>
+<section style="padding-top:0"><div class="container"><h2>أسئلة متكررة</h2><div class="faq"><details><summary>إزاي أحسب معدل دوران العمالة؟</summary><p>معدل الدوران = (عدد اللي سابوا الشغل خلال الفترة ÷ متوسط عدد الموظفين) × 100، والمتوسط = (عدد أول الفترة + عدد آخر الفترة) ÷ 2.</p></details><details><summary>إيه المعدل الطبيعي لدوران العمالة؟</summary><p>بيختلف حسب القطاع، لكن عمومًا أقل من 10% سنويًا ممتاز، و10-20% طبيعي، وأكتر من 20% محتاج دراسة الأسباب، وفي قطاعات زي الكول سنتر والتجزئة بيبقى أعلى.</p></details><details><summary>إيه الفرق بين الدوران الاختياري والإجباري؟</summary><p>الاختياري هو الاستقالات بقرار الموظف، والإجباري هو الفصل أو إنهاء العقد من الشركة. الاختياري هو المؤشر الأهم لمشاكل بيئة العمل والرواتب.</p></details><details><summary>إزاي أقلل دوران العمالة؟</summary><p>ابدأ بمقابلات نهاية الخدمة لمعرفة الأسباب الحقيقية، وراجع هيكل الرواتب مقارنة بالسوق، وحسّن التهيئة في أول 90 يوم ودور المدير المباشر.</p></details></div>
+<h2 style="margin-top:30px;font-size:20px">أدوات تانية مجانية</h2><div class="chips" style="margin-top:8px">
+<a class="chip" style="background:var(--paper);color:var(--ink);border:1px solid var(--line)" href="net-salary-calculator.html">حاسبة المرتب الصافي</a>
+<a class="chip" style="background:var(--paper);color:var(--ink);border:1px solid var(--line)" href="annual-leave-calculator.html">حاسبة الإجازة السنوية</a>
+<a class="chip" style="background:var(--paper);color:var(--ink);border:1px solid var(--line)" href="overtime-calculator.html">حاسبة الأوفرتايم</a>
+<a class="chip" style="background:var(--paper);color:var(--ink);border:1px solid var(--line)" href="turnover-rate-calculator.html">معدل دوران العمالة</a></div></div></section>
+</main>
+<footer><div class="container">
+<div class="fl"><a href="../index.html">الرئيسية</a><a href="../store/">متجر نماذج HR</a><a href="../consultation/">حجز استشارة</a><a href="../cv-bank/">بنك السير الذاتية</a><a href="../tools/net-salary-calculator.html">حاسبة المرتب الصافي</a><a href="../tools/annual-leave-calculator.html">حاسبة الإجازات</a><a href="../tools/overtime-calculator.html">حاسبة الأوفرتايم</a><a href="../tools/turnover-rate-calculator.html">معدل دوران العمالة</a></div>
+© <span id="y">2026</span> Swordjob · <a href="mailto:info@swordjob.com">info@swordjob.com</a> · واتساب <a href="https://wa.me/201044811966" dir="ltr">01044811966</a>
+</div></footer>
+<script src="../assets/sj-config.js"></script>
+<script src="../assets/sj-common.js"></script>
+<script>(function(){
+function calc(){function n(i){return +document.getElementById(i).value||0}var f=SJ.fmt;var avg=(n("s")+n("e"))/2,p=+document.getElementById("p").value;
+var r=avg?n("l")/avg*100:0,ann=r*12/p,vo=document.getElementById("v").value;var lvl=ann<10?"منخفض (ممتاز)":ann<20?"طبيعي في أغلب القطاعات":ann<35?"مرتفع ومحتاج متابعة":"مرتفع جدًا ومحتاج خطة احتفاظ عاجلة";
+document.getElementById("res").innerHTML='<div class="small" style="color:#a9c3b0">معدل دوران العمالة للفترة</div><div class="big">'+f(r)+'%</div><table>'+
+'<tr><td>متوسط عدد الموظفين</td><td>'+f(avg)+'</td></tr>'+(p!==12?'<tr><td>المعدل السنوي المتوقع</td><td>'+f(ann)+'%</td></tr>':'')+
+(vo!==""?'<tr><td>معدل الدوران الاختياري (استقالات)</td><td>'+f(avg?n("v")/avg*100:0)+'%</td></tr>':'')+
+'<tr><td>معدل الاحتفاظ التقريبي</td><td>'+f(Math.max(100-r,0))+'%</td></tr><tr><td>التقييم (سنوي)</td><td>'+lvl+'</td></tr></table>'}
+["s","e","l","v","p"].forEach(function(i){document.getElementById(i).addEventListener("input",calc)});calc();})();</script>
+</body>
+</html>
